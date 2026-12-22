@@ -2,6 +2,8 @@
 
 A complete vocal chain in one plugin, by Faderhaus. VST3 for Windows, built with JUCE.
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z6C22C3YPM)
+
 ![FH Vocal Strip](docs/screenshot.png)
 
 Eleven modules in a fixed order. Every module is the actual Faderhaus plugin, embedded with its own editor: click a tile
